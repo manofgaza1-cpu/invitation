@@ -1,0 +1,8 @@
+﻿Élément,Où le trouver dans le code
+**Vos prénoms**,Lignes ~340-342 : `Votre Prénom` & `Son Prénom`
+**La date**,Ligne ~349 et ligne ~508 : `22 Novembre 2026`
+**Compte à rebours**,Ligne ~532 : `2026-11-22T17:30:00`
+**Votre histoire**,"Section ""Notre Histoire"" (lignes ~360-380)"
+**Horaires**,"Section ""Déroulement"" (lignes ~395-440)"
+**Lieu**,Lignes ~470-475 : adresse et nom du lieu
+**Date limite RSVP**,Ligne ~485
